@@ -1,0 +1,28 @@
+[common]
+server_addr = "8.138.152.141"
+server_port = 7000
+auth.token = "111111111111111111111111"
+
+[myapp]
+type = "tcp"
+local_ip = "0.0.0.0"
+local_port = 8090
+remote_port = 8090
+
+[javaserver]
+type = "tcp"
+local_ip = "0.0.0.0"
+local_port = 8080
+remote_port = 8080
+
+[mysql]
+type = "tcp"
+local_ip = "127.0.0.1"
+local_port = 3306
+remote_port = 3306
+
+[ngnix]
+type = "tcp"
+local_ip = "127.0.0.1"
+local_port = 8091
+remote_port = 7600

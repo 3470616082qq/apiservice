@@ -1,0 +1,5 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "maven.settingsFile": "${workspaceFolder}/settings.xml",
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
